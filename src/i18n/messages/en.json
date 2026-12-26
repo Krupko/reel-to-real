@@ -1,0 +1,18 @@
+{
+  "common": {
+    "appName": "App Name",
+    "loading": "Loading...",
+    "error": "An error occurred"
+  },
+  "auth": {
+    "login": "Sign in",
+    "logout": "Sign out",
+    "register": "Sign up",
+    "email": "Email",
+    "password": "Password"
+  },
+  "home": {
+    "title": "Home Page",
+    "description": "Welcome to our application"
+  }
+}
